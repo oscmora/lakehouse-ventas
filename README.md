@@ -7,6 +7,8 @@ métricas de negocio.
 
 Los datos son **inventados**, pero imitan los problemas que aparecen al integrar marketplaces reales.
 
+![Arquitectura del lakehouse](docs/arquitectura.png)
+
 ## Arquitectura
 
 ```
