@@ -1,0 +1,5 @@
+{"order_id":"MCO-1001","date_created":"2026-11-01T10:15:00","item":{"sku":"A15","title":"Galaxy A15"},"quantity":2,"unit_price":899000,"site":"MercadoLibre"}
+{"order_id":"MCO-1002","date_created":"2026-11-01T18:40:00","item":{"sku":"S24","title":"Galaxy S24"},"quantity":1,"unit_price":2999000,"site":"MELI"}
+{"order_id":"MCO-1003","date_created":"2026-11-02T09:05:00","item":{"sku":"A15","title":"Galaxy A15"},"quantity":3,"unit_price":899000,"site":"mercadolibre"}
+{"order_id":"MCO-1003","date_created":"2026-11-02T09:05:00","item":{"sku":"A15","title":"Galaxy A15"},"quantity":3,"unit_price":899000,"site":"mercadolibre"}
+{"order_id":"MCO-1004","date_created":"2026-11-03T12:00:00","item":{"sku":"RN14","title":"Redmi Note 14"},"quantity":null,"unit_price":1049000,"site":"MercadoLibre"}

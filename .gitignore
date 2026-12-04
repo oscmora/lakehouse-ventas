@@ -1,0 +1,21 @@
+# Lo que genera sbt al compilar
+target/
+project/target/
+project/project/
+
+# Lo que generan VS Code y Metals
+.bsp/
+.metals/
+.bloop/
+.vscode/
+project/metals.sbt
+
+# Lo que genera Spark
+spark-warehouse/
+metastore_db/
+derby.log
+*.log
+
+# Plata y oro se generan corriendo el pipeline: solo se sube el bronce
+datos/plata/
+datos/oro/
